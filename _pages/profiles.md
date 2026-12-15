@@ -74,7 +74,7 @@ profiles:
     image_circular: true
     more_info: "<p>Leopold Mürtz, BSc student</p>"
     
-    - name: Philipp Sewing
+  - name: Philipp Sewing
     align: right
     image: philipp.jpg
     content: philipp.md
