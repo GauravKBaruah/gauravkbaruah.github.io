@@ -1,0 +1,3 @@
+Hello! I'm Anjali, a project associate joining the EEDR lab. I recently graduated from IISER Bhopal with a BS-MS in Biological Sciences, where I did my thesis on pollen transfer between co-flowering plants in the Himalayas. Here, I am planning to work on how trait variation shapes the way species respond to global change, with fieldwork as a part of it. I'm interested in plant-pollinator interactions and in understanding how species adapt to changing environments. I'm particularly curious about what that means for conservation. 
+
+Outside of work, I get bored easily, so I'm always looking for something new (and then I get bored of that too). I love to dance and hope to travel almost everywhere in the world!
