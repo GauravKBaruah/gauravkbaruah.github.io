@@ -45,13 +45,14 @@ profiles:
     image_circular: true
     more_info: "<p>Aryan Awasthi, BS student</p> <p>IISc, India</p>"
 
-  - name: Philipp Sewing
-    align: left
-    image: philipp.jpg
-    content: philipp.md
-    image_circular: true
-    more_info: "<p>Philipp Sewing, BSc student</p> <p>Bielefeld University</p>"
 
+  - name: Anjali Jayan
+    align: left
+    image: anjali.jpg
+    content: anjali.md
+    image_circular: true
+    more_info: "<p>Anjali P J, Project Associate </p> <p>IISc, India</p>"
+    
   - name: Ritabrata Saha
     align: right
     image: rito.jpg
@@ -72,4 +73,11 @@ profiles:
     content: leo.md
     image_circular: true
     more_info: "<p>Leopold Mürtz, BSc student</p>"
+    
+    - name: Philipp Sewing
+    align: right
+    image: philipp.jpg
+    content: philipp.md
+    image_circular: true
+    more_info: "<p>Philipp Sewing, BSc student</p> <p>Bielefeld University</p>"
 ---
