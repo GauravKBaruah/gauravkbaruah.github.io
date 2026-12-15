@@ -51,7 +51,7 @@ profiles:
     image: anjali.jpg
     content: anjali.md
     image_circular: true
-    more_info: "<p>Anjali P J, Project Associate </p> <p>IISc, India</p>"
+    more_info: "<p>Anjali P J, Research Assistant </p> <p>IISc, India</p>"
     
   - name: Ritabrata Saha
     align: right
