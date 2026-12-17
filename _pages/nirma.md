@@ -1,0 +1,5 @@
+I am currently doing my MSc project at the Centre for Ecological Sciences, at EEDR lab in Indian Institute of Science (IISc), Bengaluru. I am pursuing my MSc in Botany at St. Joseph’s University, Bengaluru.
+
+My academic interests lie broadly in plant ecology, biodiversity, forest ecology and restoration ecology. I am particularly interested in plant–pollinator interactions, functional diversity and understanding how environmental changes influence species interactions and ecological communities. I am also curious about eco-evolutionary dynamics, ecological networks and the factors influencing ecosystem stability and resilience. I would like to develop my skills in ecological research and data analysis.
+
+Beyond academics, I enjoy creative writing, particularly writing short skits and developing ideas for stage performances. I have a keen interest in cultural activities, storytelling and event organisation.
