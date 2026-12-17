@@ -59,9 +59,16 @@ profiles:
     content: rito.md
     image_circular: true
     more_info: "<p>Rito Saha, BS student, Physical Sciences</p> <p>IISc, India</p>"
+    
+  - name: Nirma Mali
+    align: left
+    image: nirma.jpg
+    content: nirma.md
+    image_circular: true
+    more_info: "<p>Nirma Mali, MSc project student from St. Josephs </p> <p>IISc, India</p>"
 
   - name: Sarah Antl
-    align: left
+    align: right
     image: sarah.jpg
     content: sarah.md
     image_circular: true
